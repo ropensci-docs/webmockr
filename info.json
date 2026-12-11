@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "bade642221de5a3416c206de74bac13fa7746a20",
+    "author": "Scott Chamberlain <sckott@fastmail.com>",
+    "time": "2026-12-11T17:46:32Z",
+    "files": 1,
+    "merge": false,
+    "message": "add news entry for hadleys PR\n"
+  },
+  "repo": "https://github.com/ropensci/webmockr",
+  "pkg": "webmockr",
+  "time": "2026-12-11T19:26:54Z"
+}
