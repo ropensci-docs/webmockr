@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "ab314e77b9a14a7e822dbc479d0e751de1a46b19",
+    "author": "Scott Chamberlain <sckott@fastmail.com>",
+    "time": "2026-12-17T23:37:23Z",
+    "files": 1,
+    "merge": false,
+    "message": "update codemeta.json\n"
+  },
+  "repo": "https://github.com/ropensci/webmockr",
+  "pkg": "webmockr",
+  "time": "2026-12-18T00:55:15Z"
+}
